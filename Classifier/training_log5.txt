@@ -1,0 +1,41 @@
+Warning: keeping rare labels with fewer than 2 source groups in train only. Counts: {'23150': 1, '116570': 1, '516975': 1, '23724': 1}
+Preload mode: setting num_workers=0 to avoid memory duplication.
+Preloading 24885 train features into RAM ...
+  Preloaded 24885 spectrograms (2395 MB)
+Preloading 5332 val features into RAM ...
+  Preloaded 5332 spectrograms (513 MB)
+Power-law sampling with exponent=-0.5
+Subsampling: 12442/24885 samples per epoch (50%)
+Using Focal Loss (gamma=2.0, smoothing=0.0)
+Backbone FROZEN for epochs 1-2 (head-only warmup)
+{
+  "epoch": 1,
+  "train": {
+    "accuracy": 0.004179392380646198,
+    "macro_f1": 0.0017159824806500161,
+    "weighted_f1": 0.0024848481281518737,
+    "loss": 5.593654864873642
+  },
+  "val": {
+    "accuracy": 0.00450112528132033,
+    "macro_f1": 0.0013525375871774317,
+    "weighted_f1": 0.002790342072606043,
+    "loss": 5.383346347581773
+  }
+}
+{
+  "epoch": 2,
+  "train": {
+    "accuracy": 0.009644751647645073,
+    "macro_f1": 0.0053913927342419945,
+    "weighted_f1": 0.007800320214518687,
+    "loss": 5.253993117503631
+  },
+  "val": {
+    "accuracy": 0.03375843960990248,
+    "macro_f1": 0.011763348065299141,
+    "weighted_f1": 0.021798148050544686,
+    "loss": 4.833853880564372
+  }
+}
+Backbone UNFROZEN from epoch 3 onward (full fine-tuning)

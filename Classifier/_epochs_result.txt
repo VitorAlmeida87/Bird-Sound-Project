@@ -1,0 +1,10 @@
+>> Backbone FROZEN for epochs 1-2 (head-only warmup)
+Epoch 1: train_loss=5.5937 train_acc=0.0042 train_f1=0.0017 | val_loss=5.3833 val_acc=0.0045 val_f1=0.0014
+Epoch 2: train_loss=5.2540 train_acc=0.0096 train_f1=0.0054 | val_loss=4.8339 val_acc=0.0338 val_f1=0.0118
+>> Backbone UNFROZEN from epoch 3 onward (full fine-tuning)
+Epoch 3: train_loss=4.2903 train_acc=0.0988 train_f1=0.0706 | val_loss=3.2029 val_acc=0.2838 val_f1=0.1929
+Epoch 4: train_loss=3.6424 train_acc=0.1717 train_f1=0.1436 | val_loss=2.4009 val_acc=0.4122 val_f1=0.3297
+Epoch 5: train_loss=3.2232 train_acc=0.2270 train_f1=0.2092 | val_loss=2.1079 val_acc=0.4946 val_f1=0.4139
+Epoch 6: train_loss=3.0957 train_acc=0.2895 train_f1=0.2782 | val_loss=1.8594 val_acc=0.5424 val_f1=0.4651
+
+Total epochs: 6

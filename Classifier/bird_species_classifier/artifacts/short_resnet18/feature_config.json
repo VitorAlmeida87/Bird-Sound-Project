@@ -1,0 +1,19 @@
+{
+  "sample_rate": 32000,
+  "n_mels": 128,
+  "n_fft": 2048,
+  "hop_length": 512,
+  "fmin": 150,
+  "fmax": null,
+  "prop_decrease": 0.75,
+  "apply_soft_isolation": true,
+  "soft_alpha": 0.3,
+  "soft_smooth_width": 5,
+  "adaptive_percentile_lo": 88.0,
+  "adaptive_percentile_hi": 95.0,
+  "clip_duration_sec": 3.0,
+  "focus_on_active_region": true,
+  "focus_hop_length_sec": 0.25,
+  "top_db": 80.0,
+  "eps": 1e-09
+}

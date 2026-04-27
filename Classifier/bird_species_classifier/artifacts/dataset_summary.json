@@ -1,0 +1,18 @@
+{
+  "label_column": "primary_label",
+  "provided_split_column": null,
+  "cleaning_summary": {
+    "initial_rows": 35549,
+    "dropped_missing_filename": 0,
+    "dropped_missing_label": 0,
+    "dropped_duplicate_filename": 0,
+    "final_rows": 35549
+  },
+  "task_scope": "single-species classification",
+  "num_classes": 206,
+  "split_counts": {
+    "train": 24885,
+    "test": 5332,
+    "val": 5332
+  }
+}
